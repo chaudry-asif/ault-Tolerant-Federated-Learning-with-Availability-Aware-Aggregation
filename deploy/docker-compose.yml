@@ -1,0 +1,267 @@
+version: "3.9"
+
+x-common-env: &common-env
+  NUM_CLIENTS: "5"
+  DATA_DIR: "/app/data"
+  DIRICHLET_ALPHA: "0.3"
+  LOCAL_EPOCHS: "1"
+  BATCH_SIZE: "32"
+  LR: "0.01"
+  SEED: "42"
+
+x-server-env: &server-env
+  <<: *common-env
+  NUM_ROUNDS: "10"
+  MIN_FIT_CLIENTS: "2"
+  MIN_AVAILABLE: "2"
+  FRACTION_FIT: "1.0"
+  SERVER_PORT: "8080"
+  CHECKPOINT_DIR: "/app/checkpoints"
+  RESULTS_DIR: "/app/results"
+  RESUME: "1"
+  USE_ZOOKEEPER: "1"
+  ZK_HOSTS: "zookeeper:2181"
+  ZK_SESSION_TIMEOUT: "10"
+  # Availability-aware & diversity-preserving aggregation
+  BETA: "0.8"
+  STALENESS_TAU: "5.0"
+  LAMBDA_DIV: "1.0"
+  TAU_FRESH: "2.0"
+  MAX_STALE_ROUNDS: "3"
+  UNIVERSAL_INCLUSION: "1"
+
+services:
+  # ------------------------------------------------------------------
+  # Apache ZooKeeper — coordinator election & health tracking
+  # ------------------------------------------------------------------
+  zookeeper:
+    image: zookeeper:3.9
+    container_name: ftfl-zookeeper
+    ports:
+      - "2181:2181"
+    environment:
+      ZOO_MY_ID: 1
+      ZOO_STANDALONE_ENABLED: "true"
+      ZOO_4LW_COMMANDS_WHITELIST: "mntr,conf,ruok,stat"
+    volumes:
+      - ../zk-data:/data
+      - ../zk-logs:/datalog
+    healthcheck:
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/2181; echo ruok >&3; grep -q imok <&3"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - flnet
+
+  # ------------------------------------------------------------------
+  # PRIMARY coordinator — tries to win ZooKeeper election first
+  # ------------------------------------------------------------------
+  server-primary:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-server-primary
+    depends_on:
+      zookeeper:
+        condition: service_started
+    command: ["python3", "/app/src/server/server.py"]
+    environment:
+      <<: *server-env
+      COORDINATOR_ID: "primary"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ../checkpoints:/app/checkpoints
+      - ../results:/app/results
+      - ../data:/app/data
+    networks:
+      - flnet
+    restart: "no"
+
+  # ------------------------------------------------------------------
+  # BACKUP coordinator — already running, watches ZooKeeper
+  # If primary crashes, backup wins election and takes over instantly
+  # ------------------------------------------------------------------
+  server-backup:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-server-backup
+    depends_on:
+      zookeeper:
+        condition: service_started
+    command: ["python3", "/app/src/server/server.py"]
+    environment:
+      <<: *server-env
+      COORDINATOR_ID: "backup"
+      # Backup binds to same port only AFTER it wins election.
+      # It cannot bind 8080 while primary holds it — clients reconnect.
+      SERVER_PORT: "8080"
+    volumes:
+      - ../checkpoints:/app/checkpoints
+      - ../results:/app/results
+      - ../data:/app/data
+    network_mode: "service:server-primary" # shares primary's network namespace
+    restart: "on-failure"
+
+  # ------------------------------------------------------------------
+  # Client 0: "stable" — fast network, low dropout
+  # ------------------------------------------------------------------
+  client0:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-client0
+    depends_on:
+      - server-primary
+    cap_add:
+      - NET_ADMIN
+    command:
+      [
+        "/app/scripts/net_emulate.sh",
+        "10",
+        "2",
+        "0",
+        "python3",
+        "/app/src/client/client.py",
+      ]
+    environment:
+      <<: *common-env
+      CLIENT_ID: "0"
+      SERVER_ADDRESS: "server-primary:8080"
+    volumes:
+      - ../data:/app/data
+    networks:
+      - flnet
+
+  # ------------------------------------------------------------------
+  # Client 1: "moderate" — medium latency + bandwidth cap
+  # ------------------------------------------------------------------
+  client1:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-client1
+    depends_on:
+      - server-primary
+    cap_add:
+      - NET_ADMIN
+    command:
+      [
+        "/app/scripts/net_emulate.sh",
+        "60",
+        "10",
+        "10",
+        "python3",
+        "/app/src/client/client.py",
+      ]
+    environment:
+      <<: *common-env
+      CLIENT_ID: "1"
+      SERVER_ADDRESS: "server-primary:8080"
+    volumes:
+      - ../data:/app/data
+    networks:
+      - flnet
+
+  # ------------------------------------------------------------------
+  # Client 2: "fragile" — high latency, low bandwidth, high dropout
+  # ------------------------------------------------------------------
+  client2:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-client2
+    depends_on:
+      - server-primary
+    cap_add:
+      - NET_ADMIN
+    command:
+      [
+        "/app/scripts/net_emulate.sh",
+        "200",
+        "40",
+        "2",
+        "python3",
+        "/app/src/client/client.py",
+      ]
+    environment:
+      <<: *common-env
+      CLIENT_ID: "2"
+      SERVER_ADDRESS: "server-primary:8080"
+    volumes:
+      - ../data:/app/data
+    networks:
+      - flnet
+
+  # ------------------------------------------------------------------
+  # Client 3: "stable" — second stable node
+  # ------------------------------------------------------------------
+  client3:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-client3
+    depends_on:
+      - server-primary
+    cap_add:
+      - NET_ADMIN
+    command:
+      [
+        "/app/scripts/net_emulate.sh",
+        "15",
+        "3",
+        "0",
+        "python3",
+        "/app/src/client/client.py",
+      ]
+    environment:
+      <<: *common-env
+      CLIENT_ID: "3"
+      SERVER_ADDRESS: "server-primary:8080"
+    volumes:
+      - ../data:/app/data
+    networks:
+      - flnet
+
+  # ------------------------------------------------------------------
+  # Client 4: "moderate" — second moderate node
+  # ------------------------------------------------------------------
+  client4:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: ftfl-inclusion:latest
+    container_name: ftfl-client4
+    depends_on:
+      - server-primary
+    cap_add:
+      - NET_ADMIN
+    command:
+      [
+        "/app/scripts/net_emulate.sh",
+        "80",
+        "15",
+        "8",
+        "python3",
+        "/app/src/client/client.py",
+      ]
+    environment:
+      <<: *common-env
+      CLIENT_ID: "4"
+      SERVER_ADDRESS: "server-primary:8080"
+    volumes:
+      - ../data:/app/data
+    networks:
+      - flnet
+
+networks:
+  flnet:
+    driver: bridge

@@ -1,0 +1,27 @@
+stages:
+  - lint
+  - test
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip
+
+default:
+  image: python:3.11-slim
+  before_script:
+    - pip install --no-cache-dir -r requirements.txt
+    - pip install --no-cache-dir black flake8
+
+lint:
+  stage: lint
+  script:
+    - black --check src tests scripts
+    - flake8 src tests scripts --max-line-length=120 --extend-ignore=E203,W503
+
+unit-tests:
+  stage: test
+  script:
+    - pytest tests/ -v --ignore=tests/smoke_simulation.py

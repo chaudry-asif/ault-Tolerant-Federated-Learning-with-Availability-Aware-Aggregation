@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# Datasets (downloaded automatically)
+data/
+
+# Generated artifacts
+checkpoints/*
+results/*
+!checkpoints/.gitkeep
+!results/.gitkeep
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+zk-data/*
+zk-logs/*
+!zk-data/.gitkeep
+!zk-logs/.gitkeep

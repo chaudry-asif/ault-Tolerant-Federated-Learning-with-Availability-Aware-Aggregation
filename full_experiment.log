@@ -1,0 +1,916 @@
+ftfl-client3  | [net_emulate] Applying tc on eth0: delay=15ms jitter=3ms rate=0mbit
+ftfl-client3  | [Client 3] Initialized: 398 train batches, 45 val batches, profile drop=0.02 straggler=0.05
+ftfl-client3  | [Client 3] Connecting to server-primary:8080
+ftfl-client3  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client3  | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client3  | 	flwr.client.start_client(
+ftfl-client3  | 		server_address='<IP>:<PORT>',
+ftfl-client3  | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client3  | 	)
+ftfl-client3  | 	Using `start_numpy_client()` is deprecated.
+ftfl-client3  | 
+ftfl-client3  |             This is a deprecated feature. It will be removed
+ftfl-client3  |             entirely in future versions of Flower.
+ftfl-client3  |         
+ftfl-client3  | [Client 3] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client3  | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client3  | 	flwr.client.start_client(
+ftfl-client3  | 		server_address='<IP>:<PORT>',
+ftfl-client3  | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client3  | 	)
+ftfl-client3  | 	Using `start_numpy_client()` is deprecated.
+ftfl-client3  | 
+ftfl-client3  |             This is a deprecated feature. It will be removed
+ftfl-client3  |             entirely in future versions of Flower.
+ftfl-client3  |         
+ftfl-client3  | [Client 3] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client3  | [Client 3] ChannelConnectivity.IDLE
+ftfl-client3  | [Client 3] ChannelConnectivity.CONNECTING
+ftfl-client3  | [Client 3] ChannelConnectivity.TRANSIENT_FAILURE
+ftfl-client3  | [Client 3] gRPC channel closed
+ftfl-client3  | [Client 3] Connection lost: <_MultiThreadedRendezvous of RPC that terminated with:
+ftfl-client3  | 	status = StatusCode.UNAVAILABLE
+ftfl-client3  | 	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client3  | 	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client3  | >
+ftfl-client3  | [Client 3] Retrying in 5 seconds...
+ftfl-client3  | [Client 3] Connecting to server-primary:8080
+ftfl-client3  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client3  | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client3  | 	flwr.client.start_client(
+ftfl-client3  | 		server_address='<IP>:<PORT>',
+ftfl-client3  | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client3  | 	)
+ftfl-client3  | 	Using `start_numpy_client()` is deprecated.
+ftfl-client3  | 
+ftfl-client3  |             This is a deprecated feature. It will be removed
+ftfl-client3  |             entirely in future versions of Flower.
+ftfl-client3  |         
+ftfl-client3  | [Client 3] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client3  | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client3  | 	flwr.client.start_client(
+ftfl-client3  | 		server_address='<IP>:<PORT>',
+ftfl-client3  | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client3  | 	)
+ftfl-client3  | 	Using `start_numpy_client()` is deprecated.
+ftfl-client3  | 
+ftfl-client3  |             This is a deprecated feature. It will be removed
+ftfl-client3  |             entirely in future versions of Flower.
+ftfl-client3  |         
+ftfl-client3  | [Client 3] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client3  | [Client 3] ChannelConnectivity.IDLE
+ftfl-client3  | [Client 3] ChannelConnectivity.CONNECTING
+ftfl-client3  | [Client 3] ChannelConnectivity.READY
+ftfl-client3  | [92mINFO [0m:      
+ftfl-client3  | [Client 3] 
+ftfl-client3  | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client3  | [Client 3] [RUN 0, ROUND ]
+ftfl-client3  | [92mINFO [0m:      Received: evaluate message 62f8da2d-f8dc-4f94-a8f6-06dd84603cef
+ftfl-client3  | [Client 3] Received: evaluate message 62f8da2d-f8dc-4f94-a8f6-06dd84603cef
+ftfl-client3  | [Client 3] Local eval | loss=0.4407 acc=0.8445 (n=1415)
+ftfl-client3  | [92mINFO [0m:      Sent reply
+ftfl-client3  | [Client 3] Sent reply
+ftfl-client3  | [92mINFO [0m:      
+ftfl-client3  | [Client 3] 
+ftfl-client3  | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client3  | [Client 3] [RUN 0, ROUND ]
+ftfl-client3  | [92mINFO [0m:      Received: train message 7eaacef2-5a65-4876-b614-df8f39758b5a
+ftfl-client3  | [Client 3] Received: train message 7eaacef2-5a65-4876-b614-df8f39758b5a
+ftfl-client3  | [Client 3] Round 1: trained on 12735 samples | loss=0.2003 acc=0.9278
+ftfl-client3  | [92mINFO [0m:      Sent reply
+ftfl-client3  | [Client 3] Sent reply
+ftfl-client3  | [92mINFO [0m:      
+ftfl-client3  | [Client 3] 
+ftfl-client3  | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client3  | [Client 3] [RUN 0, ROUND ]
+ftfl-client3  | [92mINFO [0m:      Received: evaluate message ad2a2047-8f4e-442c-9caa-598c3b3a82f2
+ftfl-client3  | [Client 3] Received: evaluate message ad2a2047-8f4e-442c-9caa-598c3b3a82f2
+ftfl-client3  | [Client 3] Local eval | loss=0.3059 acc=0.8961 (n=1415)
+ftfl-client3  | [92mINFO [0m:      Sent reply
+ftfl-client3  | [Client 3] Sent reply
+ftfl-client3  | [92mINFO [0m:      
+ftfl-client3  | [Client 3] 
+ftfl-client3  | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client3  | [Client 3] [RUN 0, ROUND ]
+ftfl-client3  | [92mINFO [0m:      Received: train message f379f624-b513-4819-8dae-cd06e59992f4
+ftfl-client3  | [Client 3] Received: train message f379f624-b513-4819-8dae-cd06e59992f4
+ftfl-client3  | [Client 3] Round 2: trained on 12735 samples | loss=0.1917 acc=0.9316
+ftfl-client3  | [92mINFO [0m:      Sent reply
+ftfl-client3  | [Client 3] Sent reply
+ftfl-client3  | [92mINFO [0m:      
+ftfl-client3  | [Client 3] 
+ftfl-client3  | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client3  | [Client 3] [RUN 0, ROUND ]
+ftfl-client3  | [92mINFO [0m:      Received: evaluate message b85361e7-22b4-48b2-b43d-7b47e23e7f66
+ftfl-client3  | [Client 3] Received: evaluate message b85361e7-22b4-48b2-b43d-7b47e23e7f66
+ftfl-server-primary  | [Strategy] ZooKeeper mode enabled — connecting to ZooKeeper for leader election.
+ftfl-server-primary  | [Strategy] Connecting to zookeeper(172.18.0.2):2181, use_ssl: False
+ftfl-server-primary  | [Strategy] Zookeeper connection established, state: CONNECTED
+ftfl-server-primary  | [Strategy] [ZK] Connected to ZooKeeper at zookeeper:2181
+ftfl-server-primary  | [Strategy] [ZK] Registered coordinator instance: primary
+ftfl-server-primary  | [Strategy] [ZK] primary is STANDBY — leader is currently: backup
+ftfl-server-primary  | [Strategy] [ZK] primary is STANDBY — watching for leader failure...
+ftfl-server-backup   | [Strategy] ZooKeeper mode enabled — connecting to ZooKeeper for leader election.
+ftfl-server-backup   | [Strategy] Connecting to zookeeper(172.18.0.2):2181, use_ssl: False
+ftfl-server-backup   | [Strategy] Zookeeper connection established, state: CONNECTED
+ftfl-server-backup   | [Strategy] [ZK] Connected to ZooKeeper at zookeeper:2181
+ftfl-server-backup   | [Strategy] [ZK] Registered coordinator instance: backup
+ftfl-server-backup   | [Strategy] [ZK] *** backup WON ELECTION — now ACTIVE coordinator ***
+ftfl-server-backup   | [Strategy] [ZK] backup starting FL server (active coordinator).
+ftfl-server-backup   | [Strategy] No checkpoint found, starting fresh.
+ftfl-server-backup   | [Strategy] Loaded latest global model checkpoint from /app/checkpoints/global_model_latest.pt
+ftfl-server-backup   | [Strategy] Resuming training from round 0
+ftfl-server-backup   | [Strategy] Starting Flower server | clients=5 rounds_remaining=10 port=8080
+ftfl-server-backup   | [92mINFO [0m:      Starting Flower server, config: num_rounds=10, no round_timeout
+ftfl-server-backup   | [Strategy] Starting Flower server, config: num_rounds=10, no round_timeout
+ftfl-server-backup   | [92mINFO [0m:      Flower ECE: gRPC server running (10 rounds), SSL is disabled
+ftfl-server-backup   | [Strategy] Flower ECE: gRPC server running (10 rounds), SSL is disabled
+ftfl-server-backup   | [92mINFO [0m:      [INIT]
+ftfl-server-backup   | [Strategy] [INIT]
+ftfl-server-backup   | [92mINFO [0m:      Using initial global parameters provided by strategy
+ftfl-server-backup   | [Strategy] Using initial global parameters provided by strategy
+ftfl-server-backup   | [92mINFO [0m:      Evaluating initial global parameters
+ftfl-server-backup   | [Strategy] Evaluating initial global parameters
+ftfl-server-backup   | [92mINFO [0m:      initial parameters (loss, other metrics): 0.35987961893081666, {'accuracy': 0.8663, 'round': 0}
+ftfl-server-backup   | [Strategy] initial parameters (loss, other metrics): 0.35987961893081666, {'accuracy': 0.8663, 'round': 0}
+ftfl-server-backup   | [92mINFO [0m:      
+ftfl-server-backup   | [Strategy] 
+ftfl-server-backup   | [92mINFO [0m:      [ROUND 1]
+ftfl-server-backup   | [Strategy] [ROUND 1]
+ftfl-server-backup   | [92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+ftfl-server-backup   | [Strategy] configure_fit: strategy sampled 2 clients (out of 2)
+ftfl-server-backup   | [92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+ftfl-server-backup   | [Strategy] aggregate_fit: received 2 results and 0 failures
+ftfl-server-backup   | [Strategy] Round 1 done in 0.01s | responses=2 stale_included=0 inclusion=0.40 avg_reliability=0.880 avg_div=1.169
+ftfl-server-backup   | [Strategy] Checkpoint saved at round 1 -> /app/checkpoints
+ftfl-server-backup   | [92mINFO [0m:      fit progress: (1, 0.40595307257175445, {'accuracy': 0.843, 'round': 1}, 47.42683689700061)
+ftfl-server-backup   | [Strategy] fit progress: (1, 0.40595307257175445, {'accuracy': 0.843, 'round': 1}, 47.42683689700061)
+ftfl-server-backup   | [92mINFO [0m:      configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [Strategy] configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [92mINFO [0m:      aggregate_evaluate: received 5 results and 0 failures
+ftfl-server-backup   | [Strategy] aggregate_evaluate: received 5 results and 0 failures
+ftfl-server-backup   | [92mINFO [0m:      
+ftfl-server-backup   | [Strategy] 
+ftfl-server-backup   | [92mINFO [0m:      [ROUND 2]
+ftfl-server-backup   | [Strategy] [ROUND 2]
+ftfl-server-backup   | [92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [Strategy] configure_fit: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [92mINFO [0m:      aggregate_fit: received 3 results and 2 failures
+ftfl-server-backup   | [Strategy] aggregate_fit: received 3 results and 2 failures
+ftfl-server-backup   | [Strategy] Round 2 done in 0.04s | responses=3 stale_included=1 inclusion=0.80 avg_reliability=0.824 avg_div=1.283
+ftfl-server-backup   | [Strategy] Checkpoint saved at round 2 -> /app/checkpoints
+ftfl-server-backup   | [92mINFO [0m:      fit progress: (2, 0.3919363351345062, {'accuracy': 0.8502, 'round': 2}, 133.5007587680011)
+ftfl-server-backup   | [Strategy] fit progress: (2, 0.3919363351345062, {'accuracy': 0.8502, 'round': 2}, 133.5007587680011)
+ftfl-server-backup   | [92mINFO [0m:      configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [Strategy] configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [92mINFO [0m:      aggregate_evaluate: received 5 results and 0 failures
+ftfl-server-backup   | [Strategy] aggregate_evaluate: received 5 results and 0 failures
+ftfl-server-backup   | [92mINFO [0m:      
+ftfl-server-backup   | [Strategy] 
+ftfl-server-backup   | [92mINFO [0m:      [ROUND 3]
+ftfl-server-backup   | [Strategy] [ROUND 3]
+ftfl-server-backup   | [92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [Strategy] configure_fit: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [92mINFO [0m:      aggregate_fit: received 4 results and 1 failures
+ftfl-server-backup   | [Strategy] aggregate_fit: received 4 results and 1 failures
+ftfl-server-backup   | [Strategy] Round 3 done in 0.02s | responses=4 stale_included=1 inclusion=1.00 avg_reliability=0.819 avg_div=1.329
+ftfl-server-backup   | [Strategy] Checkpoint saved at round 3 -> /app/checkpoints
+ftfl-server-backup   | [92mINFO [0m:      fit progress: (3, 0.33184053461551666, {'accuracy': 0.8765, 'round': 3}, 242.23243323500355)
+ftfl-server-backup   | [Strategy] fit progress: (3, 0.33184053461551666, {'accuracy': 0.8765, 'round': 3}, 242.23243323500355)
+ftfl-server-backup   | [92mINFO [0m:      configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-server-backup   | [Strategy] configure_evaluate: strategy sampled 5 clients (out of 5)
+ftfl-client1         | [net_emulate] Applying tc on eth0: delay=60ms jitter=10ms rate=10mbit
+ftfl-client1         | [Client 1] Initialized: 398 train batches, 45 val batches, profile drop=0.10 straggler=0.15
+ftfl-client1         | [Client 1] Connecting to server-primary:8080
+ftfl-client1         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client1         | 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client1         | [Client 1] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client1         | 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client1         | [Client 1] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client1         | [Client 1] ChannelConnectivity.IDLE
+ftfl-client1         | [Client 1] ChannelConnectivity.CONNECTING
+ftfl-client1         | [Client 1] ChannelConnectivity.TRANSIENT_FAILURE
+ftfl-client1         | [Client 1] gRPC channel closed
+ftfl-client1         | [Client 1] Connection lost: <_MultiThreadedRendezvous of RPC that terminated with:
+ftfl-client1         | 	status = StatusCode.UNAVAILABLE
+ftfl-client1         | 	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client1         | 	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client1         | >
+ftfl-client1         | [Client 1] Retrying in 5 seconds...
+ftfl-client1         | [Client 1] Connecting to server-primary:8080
+ftfl-client1         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client1         | 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client1         | [Client 1] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client1         | 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client1         | [Client 1] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client1         | [Client 1] ChannelConnectivity.IDLE
+ftfl-client1         | [Client 1] ChannelConnectivity.CONNECTING
+ftfl-client1         | [Client 1] ChannelConnectivity.READY
+ftfl-client1         | [92mINFO [0m:      
+ftfl-client1         | [Client 1] 
+ftfl-client1         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client1         | [Client 1] [RUN 0, ROUND ]
+ftfl-client1         | [92mINFO [0m:      Received: evaluate message b10af449-0d59-4617-86df-e383120fcf54
+ftfl-client1         | [Client 1] Received: evaluate message b10af449-0d59-4617-86df-e383120fcf54
+ftfl-client1         | [Client 1] Local eval | loss=0.5444 acc=0.7820 (n=1413)
+ftfl-client1         | [92mINFO [0m:      Sent reply
+ftfl-client1         | [Client 1] Sent reply
+ftfl-client1         | [92mINFO [0m:      
+ftfl-client1         | [Client 1] 
+ftfl-client1         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client1         | [Client 1] [RUN 0, ROUND ]
+ftfl-client1         | [92mINFO [0m:      Received: train message 13835c4f-fe8b-4b44-85e1-41b6a13a4d16
+ftfl-client1         | [Client 1] Received: train message 13835c4f-fe8b-4b44-85e1-41b6a13a4d16
+ftfl-client1         | [Client 1] Round 1: simulating DROPOUT (client unavailable).
+ftfl-client1         | [91mERROR [0m:     Client raised an exception.
+ftfl-client1         | Traceback (most recent call last):
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client1         |     reply_message = client_app(message=message, context=context)
+ftfl-client1         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client1         |     return self._call(message, context)
+ftfl-client1         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client1         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client1         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client1         |     fit_res = maybe_call_fit(
+ftfl-client1         |               ^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-client1         |     return client.fit(fit_ins)
+ftfl-client1         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client1         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client1         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client1         |     raise RuntimeError(
+ftfl-client1         | RuntimeError: client 1 simulated dropout in round 1
+ftfl-client1         | [Client 1] Client raised an exception.
+ftfl-client1         | Traceback (most recent call last):
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client1         |     reply_message = client_app(message=message, context=context)
+ftfl-client1         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client1         |     return self._call(message, context)
+ftfl-client1         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client1         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client1         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client1         |     fit_res = maybe_call_fit(
+ftfl-client1         |               ^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-client1         |     return client.fit(fit_ins)
+ftfl-client1         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client1         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client1         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client1         |     raise RuntimeError(
+ftfl-client1         | RuntimeError: client 1 simulated dropout in round 1
+ftfl-client1         | [Client 1] gRPC channel closed
+ftfl-client1         | [Client 1] Connection lost: client 1 simulated dropout in round 1
+ftfl-client1         | [Client 1] Retrying in 5 seconds...
+ftfl-client1         | [Client 1] Connecting to server-primary:8080
+ftfl-client1         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | [net_emulate] Applying tc on eth0: delay=200ms jitter=40ms rate=2mbit
+ftfl-client2         | [Client 2] Initialized: 438 train batches, 49 val batches, profile drop=0.30 straggler=0.30
+ftfl-client2         | [Client 2] Connecting to server-primary:8080
+ftfl-client2         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | [net_emulate] Applying tc on eth0: delay=10ms jitter=2ms rate=0mbit
+ftfl-client0         | [Client 0] Initialized: 232 train batches, 26 val batches, profile drop=0.02 straggler=0.05
+ftfl-client0         | [Client 0] Connecting to server-primary:8080
+ftfl-client0         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client0         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client0         | 	flwr.client.start_client(
+ftfl-client4         | [net_emulate] Applying tc on eth0: delay=80ms jitter=15ms rate=8mbit
+ftfl-client4         | [Client 4] Initialized: 224 train batches, 25 val batches, profile drop=0.10 straggler=0.15
+ftfl-client0         | 		server_address='<IP>:<PORT>',
+ftfl-client0         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client0         | 	)
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client1         | 
+ftfl-client0         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | 
+ftfl-client0         |             This is a deprecated feature. It will be removed
+ftfl-client0         |             entirely in future versions of Flower.
+ftfl-client0         |         
+ftfl-client0         | [Client 0] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client1         | [Client 1] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client1         | 	flwr.client.start_client(
+ftfl-client1         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client1         | 	)
+ftfl-client1         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client0         | 	flwr.client.start_client(
+ftfl-client0         | 		server_address='<IP>:<PORT>',
+ftfl-client1         | 
+ftfl-client0         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client0         | 	)
+ftfl-client0         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | 
+ftfl-client0         |             This is a deprecated feature. It will be removed
+ftfl-client0         |             entirely in future versions of Flower.
+ftfl-client2         | 
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client2         |         
+ftfl-client2         | [Client 2] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client4         | [Client 4] Connecting to server-primary:8080
+ftfl-client4         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client1         |             This is a deprecated feature. It will be removed
+ftfl-client1         |             entirely in future versions of Flower.
+ftfl-client1         |         
+ftfl-client4         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client4         | 	flwr.client.start_client(
+ftfl-client4         | 		server_address='<IP>:<PORT>',
+ftfl-client4         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client4         | 	)
+ftfl-client4         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client4         | 
+ftfl-client4         |             This is a deprecated feature. It will be removed
+ftfl-client4         |             entirely in future versions of Flower.
+ftfl-client4         |         
+ftfl-client4         | [Client 4] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client4         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client4         | 	flwr.client.start_client(
+ftfl-client4         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client2         | 
+ftfl-client0         |         
+ftfl-client0         | [Client 0] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client1         | [Client 1] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client1         | [Client 1] ChannelConnectivity.IDLE
+ftfl-client4         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client4         | 	)
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client0         | [Client 0] ChannelConnectivity.IDLE
+ftfl-client4         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client4         | 
+ftfl-client4         |             This is a deprecated feature. It will be removed
+ftfl-client2         |         
+ftfl-client2         | [Client 2] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client2         | [Client 2] ChannelConnectivity.IDLE
+ftfl-client4         |             entirely in future versions of Flower.
+ftfl-client4         |         
+ftfl-client4         | [Client 4] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client2         | [Client 2] ChannelConnectivity.CONNECTING
+ftfl-client2         | [Client 2] ChannelConnectivity.READY
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client4         | [Client 4] ChannelConnectivity.IDLE
+ftfl-client4         | [Client 4] ChannelConnectivity.CONNECTING
+ftfl-client4         | [Client 4] ChannelConnectivity.TRANSIENT_FAILURE
+ftfl-client2         | [Client 2] 
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client4         | [Client 4] gRPC channel closed
+ftfl-client4         | [Client 4] Connection lost: <_MultiThreadedRendezvous of RPC that terminated with:
+ftfl-client4         | 	status = StatusCode.UNAVAILABLE
+ftfl-client0         | [Client 0] ChannelConnectivity.CONNECTING
+ftfl-client4         | 	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client1         | [Client 1] ChannelConnectivity.CONNECTING
+ftfl-client1         | [Client 1] ChannelConnectivity.READY
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client2         | [92mINFO [0m:      Received: train message e2c9b2bc-4fc0-466a-b0ca-2e1ab5691682
+ftfl-client2         | [Client 2] Received: train message e2c9b2bc-4fc0-466a-b0ca-2e1ab5691682
+ftfl-client1         | [92mINFO [0m:      
+ftfl-client1         | [Client 1] 
+ftfl-client1         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] ChannelConnectivity.TRANSIENT_FAILURE
+ftfl-zookeeper       | ZooKeeper JMX enabled by default
+ftfl-zookeeper       | Using config: /conf/zoo.cfg
+ftfl-zookeeper       | 2026-06-21 22:25:24,721 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@177] - Reading configuration from: /conf/zoo.cfg
+ftfl-client2         | [Client 2] Round 1: trained on 13990 samples | loss=0.2393 acc=0.9139
+ftfl-client2         | [92mINFO [0m:      Sent reply
+ftfl-client2         | [Client 2] Sent reply
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client2         | [Client 2] 
+ftfl-client0         | [Client 0] gRPC channel closed
+ftfl-client4         | 	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client4         | >
+ftfl-client4         | [Client 4] Retrying in 5 seconds...
+ftfl-client4         | [Client 4] Connecting to server-primary:8080
+ftfl-client1         | [Client 1] [RUN 0, ROUND ]
+ftfl-client1         | [92mINFO [0m:      Received: evaluate message f54c9fdb-fc66-4a52-9b46-6cdbaf2807bb
+ftfl-client1         | [Client 1] Received: evaluate message f54c9fdb-fc66-4a52-9b46-6cdbaf2807bb
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client2         | [92mINFO [0m:      Received: evaluate message 8654e836-df59-45d0-a693-7eb0b72be3aa
+ftfl-client1         | [Client 1] Local eval | loss=0.5844 acc=0.7657 (n=1413)
+ftfl-client1         | [92mINFO [0m:      Sent reply
+ftfl-client1         | [Client 1] Sent reply
+ftfl-client1         | [92mINFO [0m:      
+ftfl-client1         | [Client 1] 
+ftfl-client2         | [Client 2] Received: evaluate message 8654e836-df59-45d0-a693-7eb0b72be3aa
+ftfl-client2         | [Client 2] Local eval | loss=0.2865 acc=0.8964 (n=1554)
+ftfl-zookeeper       | 2026-06-21 22:25:24,727 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@431] - clientPort is not set
+ftfl-zookeeper       | 2026-06-21 22:25:24,730 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@444] - secureClientPort is not set
+ftfl-zookeeper       | 2026-06-21 22:25:24,731 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@460] - observerMasterPort is not set
+ftfl-zookeeper       | 2026-06-21 22:25:24,732 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@477] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+ftfl-zookeeper       | 2026-06-21 22:25:24,741 [myid:] - ERROR [main:o.a.z.s.q.QuorumPeerConfig@702] - Invalid configuration, only one server specified (ignoring)
+ftfl-zookeeper       | 2026-06-21 22:25:24,757 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@78] - autopurge.snapRetainCount set to 3
+ftfl-zookeeper       | 2026-06-21 22:25:24,757 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@79] - autopurge.purgeInterval set to 0
+ftfl-zookeeper       | 2026-06-21 22:25:24,757 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@101] - Purge task is not scheduled.
+ftfl-zookeeper       | 2026-06-21 22:25:24,757 [myid:1] - WARN  [main:o.a.z.s.q.QuorumPeerMain@139] - Either no config or no quorum defined in config, running in standalone mode
+ftfl-zookeeper       | 2026-06-21 22:25:24,762 [myid:1] - INFO  [main:o.a.z.j.ManagedUtil@46] - Log4j 1.2 jmx support not found; jmx disabled.
+ftfl-zookeeper       | 2026-06-21 22:25:24,763 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@177] - Reading configuration from: /conf/zoo.cfg
+ftfl-zookeeper       | 2026-06-21 22:25:24,765 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@431] - clientPort is not set
+ftfl-client4         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client4         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client4         | 	flwr.client.start_client(
+ftfl-client4         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | [92mINFO [0m:      Sent reply
+ftfl-client2         | [Client 2] Sent reply
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client2         | [Client 2] 
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client2         | [92mINFO [0m:      Received: train message eff7a08e-ad95-4691-bdfc-badfebe46759
+ftfl-zookeeper       | 2026-06-21 22:25:24,765 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@444] - secureClientPort is not set
+ftfl-zookeeper       | 2026-06-21 22:25:24,765 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@460] - observerMasterPort is not set
+ftfl-zookeeper       | 2026-06-21 22:25:24,765 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@477] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+ftfl-zookeeper       | 2026-06-21 22:25:24,765 [myid:1] - ERROR [main:o.a.z.s.q.QuorumPeerConfig@702] - Invalid configuration, only one server specified (ignoring)
+ftfl-client1         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client1         | [Client 1] [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] Received: train message eff7a08e-ad95-4691-bdfc-badfebe46759
+ftfl-client2         | [Client 2] Round 2: simulating DROPOUT (client unavailable).
+ftfl-client2         | [91mERROR [0m:     Client raised an exception.
+ftfl-client2         | Traceback (most recent call last):
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client2         |     reply_message = client_app(message=message, context=context)
+ftfl-client2         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-zookeeper       | 2026-06-21 22:25:24,777 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServerMain@123] - Starting server
+ftfl-zookeeper       | 2026-06-21 22:25:24,820 [myid:1] - INFO  [main:o.a.z.s.ServerMetrics@64] - ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@4470f8a6
+ftfl-zookeeper       | 2026-06-21 22:25:24,827 [myid:1] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@51] - ACL digest algorithm is: SHA1
+ftfl-zookeeper       | 2026-06-21 22:25:24,827 [myid:1] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@65] - zookeeper.DigestAuthenticationProvider.enabled = true
+ftfl-zookeeper       | 2026-06-21 22:25:24,859 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@124] - zookeeper.snapshot.trust.empty : false
+ftfl-client4         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client4         | 	)
+ftfl-client4         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client4         | 
+ftfl-client4         |             This is a deprecated feature. It will be removed
+ftfl-client4         |             entirely in future versions of Flower.
+ftfl-client4         |         
+ftfl-client4         | [Client 4] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -   ______                  _                                          
+ftfl-client1         | [92mINFO [0m:      Received: train message 7ede34c6-6072-4cb3-90b7-ace995a1e17c
+ftfl-client1         | [Client 1] Received: train message 7ede34c6-6072-4cb3-90b7-ace995a1e17c
+ftfl-client1         | [Client 1] Round 2: trained on 12719 samples | loss=0.1509 acc=0.9501
+ftfl-client1         | [92mINFO [0m:      Sent reply
+ftfl-client1         | [Client 1] Sent reply
+ftfl-client1         | [92mINFO [0m:      
+ftfl-client1         | [Client 1] 
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -  |___  /                 | |                                         
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               | |                     
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               |_|                     
+ftfl-client4         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client4         | 	flwr.client.start_client(
+ftfl-client4         | 		server_address='<IP>:<PORT>',
+ftfl-zookeeper       | 2026-06-21 22:25:24,914 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+ftfl-zookeeper       | 2026-06-21 22:25:24,917 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:zookeeper.version=3.9.5-293c895a8d966a3ecb92872be4a1daf87d725da2, built on 2026-02-11 20:18 UTC
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client2         |     return self._call(message, context)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client1         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client1         | [Client 1] [RUN 0, ROUND ]
+ftfl-client1         | [92mINFO [0m:      Received: evaluate message 194affb0-bfe8-46d0-9983-c92806bf77da
+ftfl-client4         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client4         | 	)
+ftfl-client4         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client4         | 
+ftfl-client4         |             This is a deprecated feature. It will be removed
+ftfl-client4         |             entirely in future versions of Flower.
+ftfl-client0         | [Client 0] Connection lost: <_MultiThreadedRendezvous of RPC that terminated with:
+ftfl-client0         | 	status = StatusCode.UNAVAILABLE
+ftfl-client0         | 	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client2         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client2         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client2         |     fit_res = maybe_call_fit(
+ftfl-client2         |               ^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-client4         |         
+ftfl-client4         | [Client 4] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client4         | [Client 4] ChannelConnectivity.IDLE
+ftfl-client4         | [Client 4] ChannelConnectivity.CONNECTING
+ftfl-client4         | [Client 4] ChannelConnectivity.READY
+ftfl-client0         | 	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:172.18.0.3:8080: Failed to connect to remote host: Connection refused"
+ftfl-client0         | >
+ftfl-zookeeper       | 2026-06-21 22:25:24,917 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:host.name=f4686ac9d2cc
+ftfl-zookeeper       | 2026-06-21 22:25:24,917 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.version=17.0.19
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.vendor=Eclipse Adoptium
+ftfl-client1         | [Client 1] Received: evaluate message 194affb0-bfe8-46d0-9983-c92806bf77da
+ftfl-client2         |     return client.fit(fit_ins)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client2         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client2         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client2         |     raise RuntimeError(
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.home=/opt/java/openjdk
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.class.path=/apache-zookeeper-3.9.5-bin/bin/../zookeeper-metrics-providers/zookeeper-prometheus-metrics/target/classes:/apache-zookeeper-3.9.5-bin/bin/../zookeeper-server/target/classes:/apache-zookeeper-3.9.5-bin/bin/../build/classes:/apache-zookeeper-3.9.5-bin/bin/../zookeeper-metrics-providers/zookeeper-prometheus-metrics/target/lib/*.jar:/apache-zookeeper-3.9.5-bin/bin/../zookeeper-server/target/lib/*.jar:/apache-zookeeper-3.9.5-bin/bin/../build/lib/*.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/zookeeper-prometheus-metrics-3.9.5.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/zookeeper-jute-3.9.5.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/zookeeper-3.9.5.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/snappy-java-1.1.10.5.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/slf4j-api-2.0.13.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/simpleclient_servlet-0.9.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/simpleclient_hotspot-0.9.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/simpleclient_common-0.9.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/simpleclient-0.9.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-transport-native-unix-common-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-transport-native-epoll-4.1.130.Final-linux-x86_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-transport-classes-epoll-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-transport-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-classes-2.0.74.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final-windows-x86_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final-osx-x86_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final-osx-aarch_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final-linux-x86_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final-linux-aarch_64.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.74.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-resolver-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-handler-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-common-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-codec-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/netty-buffer-4.1.130.Final.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/metrics-core-4.1.12.1.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/logback-core-1.3.15.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/logback-classic-1.3.15.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jline-3.25.1.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-util-ajax-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-util-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-servlet-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-server-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-security-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-io-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jetty-http-9.4.58.v20250814.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/javax.servlet-api-3.1.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jackson-databind-2.15.2.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jackson-core-2.15.2.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/jackson-annotations-2.15.2.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/commons-io-2.17.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/commons-cli-1.5.0.jar:/apache-zookeeper-3.9.5-bin/bin/../lib/audience-annotations-0.12.0.jar:/apache-zookeeper-3.9.5-bin/bin/../zookeeper-*.jar:/apache-zookeeper-3.9.5-bin/bin/../zookeeper-server/src/main/resources/lib/*.jar:/conf:
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.io.tmpdir=/tmp
+ftfl-client4         | [92mINFO [0m:      
+ftfl-client4         | [Client 4] 
+ftfl-client4         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.compiler=<NA>
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.name=Linux
+ftfl-client0         | [Client 0] Retrying in 5 seconds...
+ftfl-client2         | RuntimeError: client 2 simulated dropout in round 2
+ftfl-client2         | [Client 2] Client raised an exception.
+ftfl-client2         | Traceback (most recent call last):
+ftfl-client4         | [Client 4] [RUN 0, ROUND ]
+ftfl-client4         | [92mINFO [0m:      Received: evaluate message 919dea0b-fc93-4299-8113-b7ce8f304923
+ftfl-client4         | [Client 4] Received: evaluate message 919dea0b-fc93-4299-8113-b7ce8f304923
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client2         |     reply_message = client_app(message=message, context=context)
+ftfl-client2         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client0         | [Client 0] Connecting to server-primary:8080
+ftfl-client0         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client0         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client0         | 	flwr.client.start_client(
+ftfl-client0         | 		server_address='<IP>:<PORT>',
+ftfl-client0         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client0         | 	)
+ftfl-client0         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | 
+ftfl-client0         |             This is a deprecated feature. It will be removed
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client2         |     return self._call(message, context)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client0         |             entirely in future versions of Flower.
+ftfl-client0         |         
+ftfl-client4         | [Client 4] Local eval | loss=0.4817 acc=0.8151 (n=795)
+ftfl-client0         | [Client 0] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client0         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client0         | 	flwr.client.start_client(
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.arch=aarch64
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.version=6.11.11-linuxkit
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.name=zookeeper
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.home=/home/zookeeper
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.dir=/apache-zookeeper-3.9.5-bin
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.free=108MB
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.max=1000MB
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.total=128MB
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@151] - zookeeper.enableEagerACLCheck = false
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@164] - zookeeper.digest.enabled = true
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client2         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client2         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client2         |     fit_res = maybe_call_fit(
+ftfl-client2         |               ^^^^^^^^^^^^^^^
+ftfl-client4         | [92mINFO [0m:      Sent reply
+ftfl-client4         | [Client 4] Sent reply
+ftfl-client4         | [92mINFO [0m:      
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@168] - zookeeper.closeSessionTxn.enabled = true
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@2237] - zookeeper.serializeLastProcessedZxid.enabled = true
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1585] - zookeeper.flushDelay = 0 ms
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1594] - zookeeper.maxWriteQueuePollTime = 0 ms
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1603] - zookeeper.maxBatchSize=1000
+ftfl-zookeeper       | 2026-06-21 22:25:24,918 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@289] - zookeeper.intBufferStartingSizeBytes = 1024
+ftfl-zookeeper       | 2026-06-21 22:25:24,919 [myid:1] - INFO  [main:o.a.z.s.BlueThrottle@141] - Weighed connection throttling is disabled
+ftfl-client0         | 		server_address='<IP>:<PORT>',
+ftfl-client0         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client0         | 	)
+ftfl-client0         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client0         | 
+ftfl-client0         |             This is a deprecated feature. It will be removed
+ftfl-zookeeper       | 2026-06-21 22:25:24,919 [myid:1] - INFO  [main:o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+ftfl-zookeeper       | 2026-06-21 22:25:24,919 [myid:1] - INFO  [main:o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+ftfl-zookeeper       | 2026-06-21 22:25:24,922 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1395] - minSessionTimeout set to 4000 ms
+ftfl-zookeeper       | 2026-06-21 22:25:24,922 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1404] - maxSessionTimeout set to 40000 ms
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-zookeeper       | 2026-06-21 22:25:24,925 [myid:1] - INFO  [main:o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+ftfl-zookeeper       | 2026-06-21 22:25:24,925 [myid:1] - INFO  [main:o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+ftfl-client2         |     return client.fit(fit_ins)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client2         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client2         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client4         | [Client 4] 
+ftfl-client4         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         |     raise RuntimeError(
+ftfl-client2         | RuntimeError: client 2 simulated dropout in round 2
+ftfl-client2         | [Client 2] gRPC channel closed
+ftfl-client2         | [Client 2] Connection lost: client 2 simulated dropout in round 2
+ftfl-client2         | [Client 2] Retrying in 5 seconds...
+ftfl-client2         | [Client 2] Connecting to server-primary:8080
+ftfl-client2         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client2         | 
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client4         | [Client 4] [RUN 0, ROUND ]
+ftfl-client4         | [92mINFO [0m:      Received: train message 7d485307-0dc6-4556-8c80-12842749e6b4
+ftfl-client4         | [Client 4] Received: train message 7d485307-0dc6-4556-8c80-12842749e6b4
+ftfl-client2         |         
+ftfl-client2         | [Client 2] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client0         |             entirely in future versions of Flower.
+ftfl-client0         |         
+ftfl-client0         | [Client 0] Opened insecure gRPC connection (no certificates were passed)
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client4         | [Client 4] Round 1: trained on 7155 samples | loss=0.1422 acc=0.9537
+ftfl-client4         | [92mINFO [0m:      Sent reply
+ftfl-client4         | [Client 4] Sent reply
+ftfl-client2         | 
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client2         |         
+ftfl-client2         | [Client 2] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client2         | [Client 2] ChannelConnectivity.IDLE
+ftfl-client0         | [Client 0] ChannelConnectivity.IDLE
+ftfl-client0         | [Client 0] ChannelConnectivity.CONNECTING
+ftfl-client2         | [Client 2] ChannelConnectivity.CONNECTING
+ftfl-client2         | [Client 2] ChannelConnectivity.READY
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client2         | [Client 2] 
+ftfl-client0         | [Client 0] ChannelConnectivity.READY
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client0         | [Client 0] 
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client2         | [92mINFO [0m:      Received: evaluate message 44494d1e-6b9f-4a53-8616-b88f930f96b4
+ftfl-client2         | [Client 2] Received: evaluate message 44494d1e-6b9f-4a53-8616-b88f930f96b4
+ftfl-client2         | [Client 2] Local eval | loss=0.4274 acc=0.8263 (n=1554)
+ftfl-client2         | [92mINFO [0m:      Sent reply
+ftfl-client2         | [Client 2] Sent reply
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client2         | [Client 2] 
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client4         | [92mINFO [0m:      
+ftfl-client4         | [Client 4] 
+ftfl-client4         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client0         | [92mINFO [0m:      Received: train message 5331fc8a-ac85-4d0c-812a-d83926ef1cbc
+ftfl-client0         | [Client 0] Received: train message 5331fc8a-ac85-4d0c-812a-d83926ef1cbc
+ftfl-client0         | [Client 0] Round 1: STRAGGLER - simulating extra delay of 1.58s
+ftfl-client0         | [Client 0] Round 1: trained on 7402 samples | loss=0.1353 acc=0.9510
+ftfl-client0         | [92mINFO [0m:      Sent reply
+ftfl-client0         | [Client 0] Sent reply
+ftfl-client4         | [Client 4] [RUN 0, ROUND ]
+ftfl-client4         | [92mINFO [0m:      Received: evaluate message db248d68-11d5-4294-9f33-12e59a188982
+ftfl-client4         | [Client 4] Received: evaluate message db248d68-11d5-4294-9f33-12e59a188982
+ftfl-client4         | [Client 4] Local eval | loss=0.2350 acc=0.9107 (n=795)
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client0         | [Client 0] 
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client4         | [92mINFO [0m:      Sent reply
+ftfl-client0         | [92mINFO [0m:      Received: evaluate message da7c2cb0-00ad-43f2-89e9-38335bae826e
+ftfl-client0         | [Client 0] Received: evaluate message da7c2cb0-00ad-43f2-89e9-38335bae826e
+ftfl-client0         | [Client 0] Local eval | loss=0.1597 acc=0.9440 (n=822)
+ftfl-client2         | [92mINFO [0m:      Received: train message 2af04d90-2bd2-4faf-b26e-3189a76e4eaa
+ftfl-client2         | [Client 2] Received: train message 2af04d90-2bd2-4faf-b26e-3189a76e4eaa
+ftfl-client2         | [Client 2] Round 3: simulating DROPOUT (client unavailable).
+ftfl-client2         | [91mERROR [0m:     Client raised an exception.
+ftfl-client2         | Traceback (most recent call last):
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client2         |     reply_message = client_app(message=message, context=context)
+ftfl-client0         | [92mINFO [0m:      Sent reply
+ftfl-client0         | [Client 0] Sent reply
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client0         | [Client 0] 
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client2         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client2         |     return self._call(message, context)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client2         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client0         | [92mINFO [0m:      Received: train message 430e5bda-79f7-4716-ab92-b996f7d5e4e0
+ftfl-client0         | [Client 0] Received: train message 430e5bda-79f7-4716-ab92-b996f7d5e4e0
+ftfl-client0         | [Client 0] Round 2: trained on 7402 samples | loss=0.1304 acc=0.9542
+ftfl-client0         | [92mINFO [0m:      Sent reply
+ftfl-client2         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client2         |     fit_res = maybe_call_fit(
+ftfl-client4         | [Client 4] Sent reply
+ftfl-client4         | [92mINFO [0m:      
+ftfl-client2         |               ^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-client2         |     return client.fit(fit_ins)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client4         | [Client 4] 
+ftfl-client4         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client4         | [Client 4] [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] Sent reply
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client4         | [92mINFO [0m:      Received: train message d654b373-0aee-4cc2-8fcc-bac7922b4960
+ftfl-client4         | [Client 4] Received: train message d654b373-0aee-4cc2-8fcc-bac7922b4960
+ftfl-client4         | [Client 4] Round 2: trained on 7155 samples | loss=0.1311 acc=0.9575
+ftfl-client4         | [92mINFO [0m:      Sent reply
+ftfl-client0         | [Client 0] 
+ftfl-client4         | [Client 4] Sent reply
+ftfl-client4         | [92mINFO [0m:      
+ftfl-client4         | [Client 4] 
+ftfl-client4         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client4         | [Client 4] [RUN 0, ROUND ]
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client2         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client2         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client2         |     raise RuntimeError(
+ftfl-client4         | [92mINFO [0m:      Received: evaluate message ee62604e-b471-4d6b-9b78-f925c10d20cc
+ftfl-client4         | [Client 4] Received: evaluate message ee62604e-b471-4d6b-9b78-f925c10d20cc
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client0         | [92mINFO [0m:      Received: evaluate message 39f1317f-8d3f-48fa-a50d-2b35a0a4a7b6
+ftfl-client0         | [Client 0] Received: evaluate message 39f1317f-8d3f-48fa-a50d-2b35a0a4a7b6
+ftfl-client0         | [Client 0] Local eval | loss=0.1609 acc=0.9428 (n=822)
+ftfl-client0         | [92mINFO [0m:      Sent reply
+ftfl-client2         | RuntimeError: client 2 simulated dropout in round 3
+ftfl-client2         | [Client 2] Client raised an exception.
+ftfl-client2         | Traceback (most recent call last):
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/app.py", line 496, in _start_client_internal
+ftfl-client0         | [Client 0] Sent reply
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client0         | [Client 0] 
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client0         | [92mINFO [0m:      Received: train message 8f004daf-c1e3-4227-93fc-6d80d146e293
+ftfl-client2         |     reply_message = client_app(message=message, context=context)
+ftfl-client2         |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 98, in __call__
+ftfl-client2         |     return self._call(message, context)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client_app.py", line 81, in ffn
+ftfl-client2         |     out_message = handle_legacy_message_from_msgtype(
+ftfl-client0         | [Client 0] Received: train message 8f004daf-c1e3-4227-93fc-6d80d146e293
+ftfl-client0         | [Client 0] Round 3: trained on 7402 samples | loss=0.1268 acc=0.9539
+ftfl-client0         | [92mINFO [0m:      Sent reply
+ftfl-client0         | [Client 0] Sent reply
+ftfl-client0         | [92mINFO [0m:      
+ftfl-client0         | [Client 0] 
+ftfl-client2         |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/message_handler/message_handler.py", line 130, in handle_legacy_message_from_msgtype
+ftfl-client2         |     fit_res = maybe_call_fit(
+ftfl-client0         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client0         | [Client 0] [RUN 0, ROUND ]
+ftfl-client0         | [92mINFO [0m:      Received: evaluate message 551f9dff-b89a-4c30-941f-495d83dce27f
+ftfl-client0         | [Client 0] Received: evaluate message 551f9dff-b89a-4c30-941f-495d83dce27f
+ftfl-client2         |               ^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/client.py", line 234, in maybe_call_fit
+ftfl-client2         |     return client.fit(fit_ins)
+ftfl-client2         |            ^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/usr/local/lib/python3.11/site-packages/flwr/client/numpy_client.py", line 238, in _fit
+ftfl-client2         |     results = self.numpy_client.fit(parameters, ins.config)  # type: ignore
+ftfl-client2         |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ftfl-client2         |   File "/app/src/client/client.py", line 194, in fit
+ftfl-client2         |     raise RuntimeError(
+ftfl-client2         | RuntimeError: client 2 simulated dropout in round 3
+ftfl-client2         | [Client 2] gRPC channel closed
+ftfl-client2         | [Client 2] Connection lost: client 2 simulated dropout in round 3
+ftfl-client2         | [Client 2] Retrying in 5 seconds...
+ftfl-client2         | [Client 2] Connecting to server-primary:8080
+ftfl-client2         | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client2         | 
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client2         |         
+ftfl-client2         | [Client 2] DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+ftfl-client2         | 	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+ftfl-client2         | 	flwr.client.start_client(
+ftfl-client2         | 		server_address='<IP>:<PORT>',
+ftfl-client2         | 		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+ftfl-client2         | 	)
+ftfl-client2         | 	Using `start_numpy_client()` is deprecated.
+ftfl-client2         | 
+ftfl-client2         |             This is a deprecated feature. It will be removed
+ftfl-client2         |             entirely in future versions of Flower.
+ftfl-client2         |         
+ftfl-client2         | [Client 2] Opened insecure gRPC connection (no certificates were passed)
+ftfl-client2         | [Client 2] ChannelConnectivity.IDLE
+ftfl-client2         | [Client 2] ChannelConnectivity.CONNECTING
+ftfl-client2         | [Client 2] ChannelConnectivity.READY
+ftfl-client2         | [92mINFO [0m:      
+ftfl-client2         | [Client 2] 
+ftfl-client2         | [92mINFO [0m:      [RUN 0, ROUND ]
+ftfl-client2         | [Client 2] [RUN 0, ROUND ]
+ftfl-client2         | [92mINFO [0m:      Received: evaluate message e73d5c19-04ee-4d38-894e-bad290c98ba6
+ftfl-client2         | [Client 2] Received: evaluate message e73d5c19-04ee-4d38-894e-bad290c98ba6
+ftfl-zookeeper       | 2026-06-21 22:25:24,929 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+ftfl-zookeeper       | 2026-06-21 22:25:24,941 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1622] - The max bytes for all large requests are set to 104857600
+ftfl-zookeeper       | 2026-06-21 22:25:24,941 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1636] - The large request threshold is set to -1
+ftfl-zookeeper       | 2026-06-21 22:25:24,941 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@387] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir /datalog/version-2 snapdir /data/version-2
+ftfl-zookeeper       | 2026-06-21 22:25:25,033 [myid:1] - INFO  [main:o.e.j.u.l.Log@170] - Logging initialized @3101ms to org.eclipse.jetty.util.log.Slf4jLog
+ftfl-zookeeper       | 2026-06-21 22:25:25,243 [myid:1] - WARN  [main:o.e.j.s.h.ContextHandler@1662] - o.e.j.s.ServletContextHandler@6b695b06{/,null,STOPPED} contextPath ends with /*
+ftfl-zookeeper       | 2026-06-21 22:25:25,243 [myid:1] - WARN  [main:o.e.j.s.h.ContextHandler@1673] - Empty contextPath
+ftfl-zookeeper       | 2026-06-21 22:25:25,267 [myid:1] - INFO  [main:o.e.j.s.Server@375] - jetty-9.4.58.v20250814; built: 2025-08-14T02:28:49.637Z; git: 8f1440587e9e4ae7db3d74cf205643f3d707148d; jvm 17.0.19+10
+ftfl-zookeeper       | 2026-06-21 22:25:25,310 [myid:1] - INFO  [main:o.e.j.s.s.DefaultSessionIdManager@334] - DefaultSessionIdManager workerName=node0
+ftfl-zookeeper       | 2026-06-21 22:25:25,310 [myid:1] - INFO  [main:o.e.j.s.s.DefaultSessionIdManager@339] - No SessionScavenger set, using defaults
+ftfl-zookeeper       | 2026-06-21 22:25:25,311 [myid:1] - INFO  [main:o.e.j.s.s.HouseKeeper@132] - node0 Scavenging every 660000ms
+ftfl-zookeeper       | 2026-06-21 22:25:25,318 [myid:1] - WARN  [main:o.e.j.s.ConstraintSecurityHandler@759] - ServletContext@o.e.j.s.ServletContextHandler@6b695b06{/,null,STARTING} has uncovered http methods for path: /*
+ftfl-zookeeper       | 2026-06-21 22:25:25,335 [myid:1] - INFO  [main:o.e.j.s.h.ContextHandler@921] - Started o.e.j.s.ServletContextHandler@6b695b06{/,null,AVAILABLE}
+ftfl-zookeeper       | 2026-06-21 22:25:25,363 [myid:1] - INFO  [main:o.e.j.s.AbstractConnector@333] - Started ServerConnector@4b741d6d{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+ftfl-zookeeper       | 2026-06-21 22:25:25,363 [myid:1] - INFO  [main:o.e.j.s.Server@415] - Started @3431ms
+ftfl-zookeeper       | 2026-06-21 22:25:25,363 [myid:1] - INFO  [main:o.a.z.s.a.JettyAdminServer@201] - Started AdminServer on address 0.0.0.0, port 8080 and command URL /commands
+ftfl-zookeeper       | 2026-06-21 22:25:25,381 [myid:1] - INFO  [main:o.a.z.s.ServerCnxnFactory@172] - Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+ftfl-zookeeper       | 2026-06-21 22:25:25,382 [myid:1] - WARN  [main:o.a.z.s.ServerCnxnFactory@337] - maxCnxns is not configured, using default value 0.
+ftfl-zookeeper       | 2026-06-21 22:25:25,384 [myid:1] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@652] - Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 16 worker threads, and 64 kB direct buffers.
+ftfl-zookeeper       | 2026-06-21 22:25:25,385 [myid:1] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@660] - binding to port /0.0.0.0:2181
+ftfl-zookeeper       | 2026-06-21 22:25:25,406 [myid:1] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+ftfl-zookeeper       | 2026-06-21 22:25:25,406 [myid:1] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+ftfl-zookeeper       | 2026-06-21 22:25:25,407 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@137] - zookeeper.snapshotSizeFactor = 0.33
+ftfl-zookeeper       | 2026-06-21 22:25:25,407 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@157] - zookeeper.commitLogCount=500
+ftfl-zookeeper       | 2026-06-21 22:25:25,415 [myid:1] - INFO  [main:o.a.z.s.p.SnapStream@61] - zookeeper.snapshot.compression.method = CHECKED
+ftfl-zookeeper       | 2026-06-21 22:25:25,417 [myid:1] - INFO  [main:o.a.z.s.p.FileSnap@86] - Reading snapshot /data/version-2/snapshot.0
+ftfl-zookeeper       | 2026-06-21 22:25:25,420 [myid:1] - INFO  [main:o.a.z.s.DataTree@1707] - The digest value is empty in snapshot
+ftfl-zookeeper       | 2026-06-21 22:25:25,432 [myid:1] - INFO  [main:o.a.z.a.ZKAuditProvider@42] - ZooKeeper audit is disabled.
+ftfl-zookeeper       | 2026-06-21 22:25:25,434 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@372] - 17 txns loaded in 9 ms
+ftfl-zookeeper       | 2026-06-21 22:25:25,434 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@294] - Snapshot loaded in 28 ms, highest zxid is 0x11, digest is 6344883633
+ftfl-zookeeper       | 2026-06-21 22:25:25,435 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@480] - Snapshotting: 0x11 to /data/version-2/snapshot.11
+ftfl-zookeeper       | 2026-06-21 22:25:25,437 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@588] - Snapshot taken in 2 ms
+ftfl-zookeeper       | 2026-06-21 22:25:25,449 [myid:1] - INFO  [main:o.a.z.s.RequestThrottler@75] - zookeeper.request_throttler.shutdownTimeout = 10000 ms
+ftfl-zookeeper       | 2026-06-21 22:25:25,450 [myid:] - INFO  [ProcessThread(sid:0 cport:2181)::o.a.z.s.PrepRequestProcessor@138] - PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+ftfl-zookeeper       | 2026-06-21 22:25:25,485 [myid:1] - INFO  [main:o.a.z.s.ContainerManager@83] - Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+ftfl-zookeeper       | 2026-06-21 22:25:30,089 [myid:] - INFO  [SyncThread:0:o.a.z.s.p.FileTxnLog@291] - Creating new log file: log.12
